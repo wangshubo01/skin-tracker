@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-10-26 05:48:43",
-  "total": 9588,
-  "new_count": 5,
+  "updated_at": "2026-11-02 07:18:22",
+  "total": 9607,
+  "new_count": 19,
   "groups": {
     "时装皮肤-Apex": [
       {
@@ -34528,11 +34528,173 @@
     ],
     "时装皮肤-Fortnite": [
       {
+        "name": "Ms. All Sunday",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_weldflush/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_WeldFlush/icon.png",
+        "first_seen": "2026-11-02T07:17:24.333319",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Rocky Rugahand",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailyam/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_TonicMailYam/icon.png",
+        "first_seen": "2026-11-02T07:17:24.318444",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
+        "name": "Buccaneer Brigand Jones",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_tacticalrecon_grit/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_TacticalRecon_Grit/icon.png",
+        "first_seen": "2026-11-02T07:17:24.306799",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Solid Gold A$AP Rocky",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_spillstrike/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_SpillStrike/icon.png",
+        "first_seen": "2026-11-02T07:17:24.295238",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Pink Star Lil Uzi Vert",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorye/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_RookGeckoRye/icon.png",
+        "first_seen": "2026-11-02T07:17:24.272578",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
+        "name": "Kawaii Team Leader",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_raspberrypaw_gummy/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_RaspberryPaw_Gummy/icon.png",
+        "first_seen": "2026-11-02T07:17:24.265810",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Class President Nemia",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_pocketbobble/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_PocketBobble/icon.png",
+        "first_seen": "2026-11-02T07:17:24.252503",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Usopp",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_loomrise/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_LoomRise/icon.png",
+        "first_seen": "2026-11-02T07:17:24.220797",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Charlotte-Sensei",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_lethalpoison/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_LethalPoison/icon.png",
+        "first_seen": "2026-11-02T07:17:24.216340",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Captain X",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_juniperburlap/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_JuniperBurlap/icon.png",
+        "first_seen": "2026-11-02T07:17:24.210156",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Sanji",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_insightbawl/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_InsightBawl/icon.png",
+        "first_seen": "2026-11-02T07:17:24.205550",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Portgas D. Ace",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_hermitflop/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_HermitFlop/icon.png",
+        "first_seen": "2026-11-02T07:17:24.197571",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Buggy",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_flipperbalm/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_FlipperBalm/icon.png",
+        "first_seen": "2026-11-02T07:17:24.175855",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Privateer Oscar",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_fiercestripe_admiral/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_FierceStripe_Admiral/icon.png",
+        "first_seen": "2026-11-02T07:17:24.170527",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Monkey D. Luffy",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_celerystitch/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CeleryStitch/icon.png",
+        "first_seen": "2026-11-02T07:17:24.138829",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Roronoa Zoro",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_brandcreed/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_BrandCreed/icon.png",
+        "first_seen": "2026-11-02T07:17:24.129182",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Nami",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_boastjoint/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_BoastJoint/icon.png",
+        "first_seen": "2026-11-02T07:17:24.126031",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Dek",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_altogorgon/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_AltoGorgon/icon.png",
+        "first_seen": "2026-11-02T07:17:24.112415",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
         "name": "HamiKuma",
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_zenithpair/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_ZenithPair/icon.png",
         "first_seen": "2026-10-26T05:47:48.181477",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34541,7 +34703,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_ivorydwell/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_IvoryDwell/icon.png",
         "first_seen": "2026-10-26T05:47:48.125030",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34550,7 +34712,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_fonduepaper/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_FonduePaper/icon.png",
         "first_seen": "2026-10-26T05:47:48.111414",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34559,7 +34721,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_cargolying/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CargoLying/icon.png",
         "first_seen": "2026-10-26T05:47:48.091864",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34568,7 +34730,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_asidedepot/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_AsideDepot/icon.png",
         "first_seen": "2026-10-26T05:47:48.081951",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -74214,6 +74376,15 @@
       }
     ],
     "枪械皮肤-Valorant": [
+      {
+        "name": "Brainwaves Bandit",
+        "image_url": "https://media.valorant-api.com/weaponskins/36082abe-4266-5cbf-75f4-89b8218048f1/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-02T07:17:21.992623",
+        "is_new": true,
+        "rarity": "Select",
+        "rarity_color": "#5a9fe2"
+      },
       {
         "name": "Solarium Hammer",
         "image_url": "https://media.valorant-api.com/weaponskins/afe4c665-4352-52ee-b77c-f29fd008ad11/displayicon.png",
