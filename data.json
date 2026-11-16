@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-09 07:41:53",
-  "total": 9610,
-  "new_count": 3,
+  "updated_at": "2026-11-16 07:41:40",
+  "total": 9622,
+  "new_count": 12,
   "groups": {
     "时装皮肤-Apex": [
       {
@@ -34528,11 +34528,74 @@
     ],
     "时装皮肤-Fortnite": [
       {
+        "name": "Lil Uzi Vert",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_RookGeckoRod/icon.png",
+        "first_seen": "2026-11-16T07:40:38.387797",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
+        "name": "Cap'n Hatsune Miku",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_PeonyPizza/icon.png",
+        "first_seen": "2026-11-16T07:40:38.377428",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
+        "name": "PIRATE D. SPEEDY",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_locketsnug/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_LocketSnug/icon.png",
+        "first_seen": "2026-11-16T07:40:38.365843",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
+        "name": "N.E.K.O.",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_hoodieblast_meow/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_HoodieBlast_Meow/icon.png",
+        "first_seen": "2026-11-16T07:40:38.358179",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Solid Gold Miku",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_fledgravel/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_FledGravel/icon.png",
+        "first_seen": "2026-11-16T07:40:38.348087",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Treasure Hunter Hope",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_covertshadow/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CovertShadow/icon.png",
+        "first_seen": "2026-11-16T07:40:38.336423",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Kasane Teto",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_cactusbait/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CactusBait/icon.png",
+        "first_seen": "2026-11-16T07:40:38.329352",
+        "is_new": true,
+        "rarity": "Icon Series",
+        "rarity_color": "#00e5ff"
+      },
+      {
         "name": "Helicopter Flacko",
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_tonicmailweb/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_TonicMailWeb/icon.png",
         "first_seen": "2026-11-09T07:41:03.077277",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Icon Series",
         "rarity_color": "#00e5ff"
       },
@@ -34541,7 +34604,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_spillstrike/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_SpillStrike/icon.png",
         "first_seen": "2026-11-09T07:41:03.054985",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34550,7 +34613,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_rumbashowy/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_RumbaShowy/icon.png",
         "first_seen": "2026-11-09T07:41:03.034940",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -74403,6 +74466,51 @@
       }
     ],
     "枪械皮肤-Valorant": [
+      {
+        "name": "Snowfall Axe",
+        "image_url": "https://media.valorant-api.com/weaponskins/6e8cdb91-47e8-079f-23cf-bd81bc1ec6e1/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-16T07:40:36.651392",
+        "is_new": true,
+        "rarity": "Exclusive",
+        "rarity_color": "#f5955b"
+      },
+      {
+        "name": "Snowfall Spectre",
+        "image_url": "https://media.valorant-api.com/weaponskins/59ad51a9-4552-7e6c-d0f1-d6a7ca9a499c/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-16T07:40:36.639527",
+        "is_new": true,
+        "rarity": "Deluxe",
+        "rarity_color": "#009587"
+      },
+      {
+        "name": "Snowfall Marshal",
+        "image_url": "https://media.valorant-api.com/weaponskins/3abd59e8-43ae-d32f-c150-3f84a8e6d27b/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-16T07:40:36.634556",
+        "is_new": true,
+        "rarity": "Deluxe",
+        "rarity_color": "#009587"
+      },
+      {
+        "name": "Snowfall Bandit",
+        "image_url": "https://media.valorant-api.com/weaponskins/19a38b38-47e0-c122-9094-8d9acde98e85/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-16T07:40:36.613586",
+        "is_new": true,
+        "rarity": "Deluxe",
+        "rarity_color": "#009587"
+      },
+      {
+        "name": "Snowfall Vandal",
+        "image_url": "https://media.valorant-api.com/weaponskins/9e7e9007-4945-a414-d5b3-eabbb551be0e/displayicon.png",
+        "source_url": "https://playvalorant.com/",
+        "first_seen": "2026-11-16T07:40:36.583044",
+        "is_new": true,
+        "rarity": "Deluxe",
+        "rarity_color": "#009587"
+      },
       {
         "name": "Brainwaves Bandit",
         "image_url": "https://media.valorant-api.com/weaponskins/36082abe-4266-5cbf-75f4-89b8218048f1/displayicon.png",
