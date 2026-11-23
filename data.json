@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-16 07:41:40",
-  "total": 9622,
-  "new_count": 12,
+  "updated_at": "2026-11-23 08:37:37",
+  "total": 9629,
+  "new_count": 7,
   "groups": {
     "时装皮肤-Apex": [
       {
@@ -33806,6 +33806,42 @@
     ],
     "枪械皮肤-CS2": [
       {
+        "name": "刺刀（★） | 深红之网",
+        "image_url": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/default_generated/weapon_bayonet_hy_webs_knife_light_png.png",
+        "source_url": "https://steamcommunity.com/market/listings/730/%E5%88%BA%E5%88%80%EF%BC%88%E2%98%85%EF%BC%89%20%7C%20%E6%B7%B1%E7%BA%A2%E4%B9%8B%E7%BD%91",
+        "first_seen": "2026-11-23T08:36:53.969395",
+        "is_new": true,
+        "rarity": "隐秘级",
+        "rarity_color": "#eb4b4b"
+      },
+      {
+        "name": "爪子刀（★） | 深红之网",
+        "image_url": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/default_generated/weapon_knife_karambit_hy_webs_knife_light_png.png",
+        "source_url": "https://steamcommunity.com/market/listings/730/%E7%88%AA%E5%AD%90%E5%88%80%EF%BC%88%E2%98%85%EF%BC%89%20%7C%20%E6%B7%B1%E7%BA%A2%E4%B9%8B%E7%BD%91",
+        "first_seen": "2026-11-23T08:36:53.967190",
+        "is_new": true,
+        "rarity": "隐秘级",
+        "rarity_color": "#eb4b4b"
+      },
+      {
+        "name": "穿肠刀（★） | 北方森林",
+        "image_url": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/default_generated/weapon_knife_gut_hy_forest_boreal_knife_light_png.png",
+        "source_url": "https://steamcommunity.com/market/listings/730/%E7%A9%BF%E8%82%A0%E5%88%80%EF%BC%88%E2%98%85%EF%BC%89%20%7C%20%E5%8C%97%E6%96%B9%E6%A3%AE%E6%9E%97",
+        "first_seen": "2026-11-23T08:36:53.965691",
+        "is_new": true,
+        "rarity": "隐秘级",
+        "rarity_color": "#eb4b4b"
+      },
+      {
+        "name": "锯齿爪刀（★） | 森林 DDPAT",
+        "image_url": "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/main/static/panorama/images/econ/default_generated/weapon_knife_widowmaker_hy_ddpat_knife_light_png.png",
+        "source_url": "https://steamcommunity.com/market/listings/730/%E9%94%AF%E9%BD%BF%E7%88%AA%E5%88%80%EF%BC%88%E2%98%85%EF%BC%89%20%7C%20%E6%A3%AE%E6%9E%97%20DDPAT",
+        "first_seen": "2026-11-23T08:36:53.964162",
+        "is_new": true,
+        "rarity": "隐秘级",
+        "rarity_color": "#eb4b4b"
+      },
+      {
         "name": "FN57 | 怒氓",
         "image_url": "https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRa7FSJvmFC1iDxPhzvt5oQS6hjCIrujqNjsH_cy2RagUjA8BwR-de5hjskNflNrnqsgaLiYgRyyythitM7Hw-sekKT-N7rXEld5dH",
         "source_url": "https://steamcommunity.com/market/listings/730/FN57%20%7C%20%E6%80%92%E6%B0%93",
@@ -34528,11 +34564,38 @@
     ],
     "时装皮肤-Fortnite": [
       {
+        "name": "Solid Gold Kasane Teto",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_yarnpuzzling/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_YarnPuzzling/icon.png",
+        "first_seen": "2026-11-23T08:36:55.539629",
+        "is_new": true,
+        "rarity": "Epic",
+        "rarity_color": "#c745ff"
+      },
+      {
+        "name": "Widowmaker",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_shonestays/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_ShoneStays/icon.png",
+        "first_seen": "2026-11-23T08:36:55.518546",
+        "is_new": true,
+        "rarity": "Gaming Legends Series",
+        "rarity_color": "#5b40a0"
+      },
+      {
+        "name": "Kiriko",
+        "image_url": "https://fortnite-api.com/images/cosmetics/br/character_danderclay/icon.png",
+        "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_DanderClay/icon.png",
+        "first_seen": "2026-11-23T08:36:55.469012",
+        "is_new": true,
+        "rarity": "Gaming Legends Series",
+        "rarity_color": "#5b40a0"
+      },
+      {
         "name": "Lil Uzi Vert",
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_rookgeckorod/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_RookGeckoRod/icon.png",
         "first_seen": "2026-11-16T07:40:38.387797",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Icon Series",
         "rarity_color": "#00e5ff"
       },
@@ -34541,7 +34604,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_peonypizza/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_PeonyPizza/icon.png",
         "first_seen": "2026-11-16T07:40:38.377428",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Icon Series",
         "rarity_color": "#00e5ff"
       },
@@ -34550,7 +34613,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_locketsnug/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_LocketSnug/icon.png",
         "first_seen": "2026-11-16T07:40:38.365843",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Icon Series",
         "rarity_color": "#00e5ff"
       },
@@ -34559,7 +34622,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_hoodieblast_meow/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_HoodieBlast_Meow/icon.png",
         "first_seen": "2026-11-16T07:40:38.358179",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34568,7 +34631,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_fledgravel/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_FledGravel/icon.png",
         "first_seen": "2026-11-16T07:40:38.348087",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34577,7 +34640,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_covertshadow/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CovertShadow/icon.png",
         "first_seen": "2026-11-16T07:40:38.336423",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Epic",
         "rarity_color": "#c745ff"
       },
@@ -34586,7 +34649,7 @@
         "image_url": "https://fortnite-api.com/images/cosmetics/br/character_cactusbait/icon.png",
         "source_url": "https://fortnite-api.com/images/cosmetics/br/Character_CactusBait/icon.png",
         "first_seen": "2026-11-16T07:40:38.329352",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Icon Series",
         "rarity_color": "#00e5ff"
       },
@@ -74471,7 +74534,7 @@
         "image_url": "https://media.valorant-api.com/weaponskins/6e8cdb91-47e8-079f-23cf-bd81bc1ec6e1/displayicon.png",
         "source_url": "https://playvalorant.com/",
         "first_seen": "2026-11-16T07:40:36.651392",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Exclusive",
         "rarity_color": "#f5955b"
       },
@@ -74480,7 +74543,7 @@
         "image_url": "https://media.valorant-api.com/weaponskins/59ad51a9-4552-7e6c-d0f1-d6a7ca9a499c/displayicon.png",
         "source_url": "https://playvalorant.com/",
         "first_seen": "2026-11-16T07:40:36.639527",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Deluxe",
         "rarity_color": "#009587"
       },
@@ -74489,7 +74552,7 @@
         "image_url": "https://media.valorant-api.com/weaponskins/3abd59e8-43ae-d32f-c150-3f84a8e6d27b/displayicon.png",
         "source_url": "https://playvalorant.com/",
         "first_seen": "2026-11-16T07:40:36.634556",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Deluxe",
         "rarity_color": "#009587"
       },
@@ -74498,7 +74561,7 @@
         "image_url": "https://media.valorant-api.com/weaponskins/19a38b38-47e0-c122-9094-8d9acde98e85/displayicon.png",
         "source_url": "https://playvalorant.com/",
         "first_seen": "2026-11-16T07:40:36.613586",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Deluxe",
         "rarity_color": "#009587"
       },
@@ -74507,7 +74570,7 @@
         "image_url": "https://media.valorant-api.com/weaponskins/9e7e9007-4945-a414-d5b3-eabbb551be0e/displayicon.png",
         "source_url": "https://playvalorant.com/",
         "first_seen": "2026-11-16T07:40:36.583044",
-        "is_new": true,
+        "is_new": false,
         "rarity": "Deluxe",
         "rarity_color": "#009587"
       },
